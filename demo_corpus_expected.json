@@ -1,0 +1,76 @@
+{
+  "expected_findings": [
+    {
+      "a": "30 days (01_refund_policy.md)",
+      "b": "two weeks (02_faq.md)",
+      "topic": "refund window",
+      "match": [
+        "30 days",
+        "two weeks"
+      ]
+    },
+    {
+      "a": "4 hours (02_faq.md)",
+      "b": "48 hours (08_support_sla.md)",
+      "topic": "support first response",
+      "match": [
+        "4 hours",
+        "48 hours"
+      ]
+    },
+    {
+      "a": "12 characters (03_security.md)",
+      "b": "6 characters (04_onboarding.md)",
+      "topic": "password minimum",
+      "match": [
+        "12 characters",
+        "6 characters"
+      ]
+    },
+    {
+      "a": "15 minutes (03_security.md)",
+      "b": "8 hours / all day (04_onboarding.md)",
+      "topic": "session timeout",
+      "match": [
+        "15 minutes",
+        "8 hours"
+      ]
+    },
+    {
+      "a": "7 years (03_security.md)",
+      "b": "90 days (05_privacy.md)",
+      "topic": "data retention after closure",
+      "match": [
+        "7 years",
+        "90 days"
+      ]
+    },
+    {
+      "a": "$50 (06_pricing.md)",
+      "b": "$200 (07_checkout_help.md)",
+      "topic": "free shipping threshold",
+      "match": [
+        "$50",
+        "$200"
+      ]
+    },
+    {
+      "a": "24 months (06_pricing.md)",
+      "b": "6 months (07_checkout_help.md)",
+      "topic": "warranty length",
+      "match": [
+        "24-month",
+        "6 months"
+      ]
+    },
+    {
+      "a": "replaces the 2024 Support Charter (08_support_sla.md)",
+      "b": "no such document exists in corpus",
+      "topic": "missing repeal target",
+      "match": [
+        "2024 support charter"
+      ]
+    }
+  ],
+  "note": "Ground truth planted in demo_corpus/. A correct single-request Savant audit should surface at least these; every returned finding must pass citation verification."
+}

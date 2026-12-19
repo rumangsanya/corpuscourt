@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+corpuscourt-out/
+# Internal planning notes (personal data) — not part of the public repo
+LAPORAN-KONSEP.md
+DRAF-POST-X.md
