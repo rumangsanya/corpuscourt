@@ -1,0 +1,65 @@
+{
+  "documents": [
+    {
+      "doc_id": "D001",
+      "path": "01_refund_policy.md",
+      "sha256": "e817986445238ffee505528f71999c907d4b7e4c1baae3988d021d69bcf8c4b9",
+      "lines": 3,
+      "chars": 170
+    },
+    {
+      "doc_id": "D002",
+      "path": "02_faq.md",
+      "sha256": "e1576f2ece19d6bbc666c4531431aac6e4ded27c05da6cf1b8c12b4bcf10eaa5",
+      "lines": 3,
+      "chars": 153
+    },
+    {
+      "doc_id": "D003",
+      "path": "03_security.md",
+      "sha256": "e2d465e793e8596a6b8eddb47414a3104b531d79cdf19ef49775c1ca8a1e26b5",
+      "lines": 4,
+      "chars": 181
+    },
+    {
+      "doc_id": "D004",
+      "path": "04_onboarding.md",
+      "sha256": "9e22df9398da28d2cd382e70debb601b33482a0ee904acfe7ecd27864d408631",
+      "lines": 2,
+      "chars": 113
+    },
+    {
+      "doc_id": "D005",
+      "path": "05_privacy.md",
+      "sha256": "5f92e4fa430ce1bce8d3120891472f500b6b0c0c773e59e6832280469fa2fc57",
+      "lines": 2,
+      "chars": 79
+    },
+    {
+      "doc_id": "D006",
+      "path": "06_pricing.md",
+      "sha256": "adffd8e1b19d0afba8c0d38721d9d9b301d44381aca9ad3769e0c82e4f712e8f",
+      "lines": 3,
+      "chars": 102
+    },
+    {
+      "doc_id": "D007",
+      "path": "07_checkout_help.md",
+      "sha256": "43be8bcab4e3957387419c78c5ece0b0f27e39ae03f735292990a57d49b32a44",
+      "lines": 3,
+      "chars": 108
+    },
+    {
+      "doc_id": "D008",
+      "path": "08_support_sla.md",
+      "sha256": "1b983581be6387b351dffa76ded528950b261fde29bbe7dcf9e339dc3f188b78",
+      "lines": 3,
+      "chars": 118
+    }
+  ],
+  "skipped_exact_duplicates": [],
+  "estimated_tokens": 500,
+  "context_limit": 4000000,
+  "fits_one_request": true,
+  "pack_sha256": "bd28ff727f08302eb55add68a4cbb9f10983cab01616750b5e69278ad9be13aa"
+}
